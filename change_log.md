@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Registered canonical HowlProject placement and added a CI guard.
+
 Recorded a pinned Frame, Plane and Proof audit rehearsal, including budget, availability and evidence integrity outcomes. Clarified the scope of the CLI descriptor contract.
 
 Strict interoperability CI now explicitly requires valid descriptors from its selected producers. Developer discovery continues to skip absent optional components. The audit records the integrated gate and the separate schema validation of pinned producers.
